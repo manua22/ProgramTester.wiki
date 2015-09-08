@@ -1,0 +1,13 @@
+- edit scanner file (should be able to choose "none")
+- edit cmd input file
+- input names of files you want to test
+- gui
+- run program
+- flag master file
+- unzip zipped folders
+- export text file with student handlers and results
+- choose identifier for output
+- output in one file
+- select output folder and output file name
+- automatically open output file after run
+- create variables for locations
